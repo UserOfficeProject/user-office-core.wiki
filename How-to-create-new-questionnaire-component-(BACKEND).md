@@ -1,7 +1,7 @@
-This document will guide you though creating new questionary component. After finishing this, you want to go and check the frontend part that's required for creating a component. https://github.com/UserOfficeProject/user-office-frontend/wiki/How-to-create-new-questionary-component
+This document will guide you through creating a new questionary component. After finishing this, you want to go and check the frontend part that's required for creating a component. https://github.com/UserOfficeProject/user-office-core/wiki/How-to-create-new-questionnaire-component-(FRONTEND)
 
 ## Add new Enum to the DataType
-Let's start by opening src/models/Template.ts the DataType enum and add your new DataType. For this example we will call our DataType INTERVAL
+Let's start by opening src/models/Template.ts the DataType enum and adding your new DataType. For this example, we will call our DataType INTERVAL
 ```
 export enum DataType {
   BOOLEAN = 'BOOLEAN',
@@ -14,7 +14,7 @@ export enum DataType {
 
 
 ## Create a new file for the component
-Create new file under src/models/questionTypes e.g. IntervalDefinition.ts
+Create a new file under src/models/questionTypes e.g. IntervalDefinition.ts
 Here add the definition of the component. The definition should contain an object conforming to the interface Question residing in src/models/questionTypes/QuestionRegistry.ts
 
 Example
@@ -57,7 +57,7 @@ Here are the fields that must be defined:
  createBlankConfig | () => any | Function that returns config initial values
  getDefaultAnswer | (field: QuestionTemplateRelation) => any | Returns the answer value for the question that is not answered yet
 
-After creating component definition, register your component by adding a new entry to the registry array in src/models/questionTypes/QuestionRegistry.ts
+After creating the component definition, register your component by adding a new entry to the registry array in src/models/questionTypes/QuestionRegistry.ts
 ```
 const registry = [
   booleanDefinition,
@@ -69,7 +69,7 @@ const registry = [
 
 ```
 ## Add new data type in the database
-Create new SQL database patch in db_patches
+Create a new SQL database patch in db_patches
 ```
 DO
 $$
@@ -90,7 +90,7 @@ LANGUAGE plpgsql;
 ## Add new FieldConfig
 Your component will probably have unique config parameters that you want the administrator to configure, and that can vary from question to question. To define a config add a new type in src/resolvers/types/FieldConfig.ts. 
 
-For example: If we want to be able to configure `units` and `property` field for our component, then it could look something like this 
+For example: If we want to be able to configure `units` and `property` fields for our component, then it could look something like this 
 
 ```
 @ObjectType()
@@ -119,6 +119,6 @@ export const FieldConfigType = createUnionType({
 });
 
 ## Next steps
-Now when the backend part is done, go ahead and implement frontend part and also add support for your new type in the user-office-factory:
-https://github.com/UserOfficeProject/user-office-frontend/wiki/How-to-create-new-questionary-component
+Now when the backend part is done, go ahead and implement the frontend part and also add support for your new type in the user-office-factory:
+https://github.com/UserOfficeProject/user-office-core/wiki/How-to-create-new-questionnaire-component-(FRONTEND)
 https://github.com/UserOfficeProject/user-office-factory
