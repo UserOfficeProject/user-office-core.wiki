@@ -1,4 +1,4 @@
-This document will guide you through creating a new component for questionary in user office software. Whenever the example code is provided it will be provided for a component called `Interval`
+This document will guide you through creating a new component for the questionnaire in user office software. Whenever the example code is provided it will be provided for a component called `Interval`
 You should start by reading the other part of this guide which talks about creating backend functionality. https://github.com/UserOfficeProject/user-office-core/wiki/How-to-create-new-questionnaire-component-(BACKEND)
 
 ## Update FieldConfig GraphQL fragment 
@@ -21,7 +21,7 @@ Create a new folder in src/components/questionary/questionaryComponents where to
 ## Create a Definition
 In the folder, you just created, create a new file e.g. IntervalDefinition.ts 
 This file will be your component definition and it conforms with the `QuestionaryComponentDefinition` interface
-This definition file is used as a facade single entry point from the questionary engine to the component.
+This definition file is used as a facade single entry point from the questionnaire engine to the component.
 
 Here are the field names and descriptions the definition has
 
@@ -29,14 +29,15 @@ Here are the field names and descriptions the definition has
  --- | :-- | :-- 
  dataType | DataType | The enum value from DataType 
  name | string | A human-readable name 
- questionaryComponent | (props: BasicComponentProps) => JSX.Element \| null | The main component that is rendered in the questionary and visible by the user (more on this below)  
+ questionaryComponent | (props: BasicComponentProps) => JSX.Element \| null | The main component that is rendered in the questionnaire and visible by the user (more on this below)  
  questionForm | () => FormComponent<Question> | A form used in the administration panel to define a question (more on this below)  
  questionTemplateRelationForm | () => FormComponent<QuestionTemplateRelation> | A form used in the administration panel to define a question template relation (more on that below) 
- renderers |   {questionRenderer: (props: { question: Question;}) => JSX.Element \| null; answerRenderer: (props: { answer: Answer }) => JSX.Element \| null;} \| null | Rendering of the question and answer that is displayed in the review, you can import and use the `defaultRenderer` for this field for the default behavior. If you want to exclude your question from review completely you can set renderers to `undefined`   
+ renderers |   Renderers | Rendering of the question and answer that is displayed in the review, you can import and use the `defaultRenderer` for this field for the default behavior. If you want to exclude your question from review completely you can set renderers to `undefined`   
  createYupValidationSchema | CreateYupValidation \| null | [Yup](https://github.com/jquense/yup) validation rules for the answer
  getYupInitialValue | GetYupInitialValue;  | Initial value for [Yup](https://github.com/jquense/yup) validation framework
+ searchCriteriaComponent | FC<SearchCriteriaInputProps>  | UI component that controls filter for searching questionnaire by the answer
  readonly | boolean;  | if true then no answer will be produced. This could be set to true for special or decorative components
- creatable | boolean;  | if true then the question can be added to a questionary. Could be set to false for special-purpose components
+ creatable | boolean;  | if true then the question can be added to a questionnaire. Could be set to false for special-purpose components
  icon | JSX.Element | The icon for the component 
 
 After specifying the component definition you need to register it by adding the reference in the `registry` array variable in src/components/questionary/QuestionaryComponentRegistry.tsx
@@ -51,8 +52,8 @@ const registry = [
 ```
 
 ## Create QuestionaryComponent
-This is the main component shown in the questionary for the user to collect an answer.
-To communicate to the outside world the questionary component accepts props of type BasicComponentProps 
+This is the main component shown in the questionnaire for the user to collect an answer.
+To communicate to the outside world the questionnaire component accepts props of type BasicComponentProps 
 ```
 interface BasicComponentProps {
   answer: Answer;
@@ -79,7 +80,7 @@ interface FormProps<ValueObjectType> {
 ```
 the field is of type Question which contains data like question text, datatype, etc...
 `template` an object containing the whole template
-`dispatch` could be used for more advanced communication to the questionary engine. To save the question dispatch event 
+`dispatch` could be used for more advanced communication to the questionnaire engine. To save the question dispatch event 
 ```
 dispatch({
             type: EventType.UPDATE_QUESTION_REQUESTED,
