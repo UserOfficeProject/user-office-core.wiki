@@ -113,5 +113,10 @@ This form's purpose is:
 ## Check your component
 By adding your component to the component registry in the step above component should show up in the template editor under the `Add question` menu. It will use the icon and name from the component definition to render the menu item.
 
-## Related
-See also https://github.com/UserOfficeProject/user-office-core/wiki/How-to-create-new-questionnaire-component-(BACKEND)
+## Next steps
+- [Backend](https://github.com/UserOfficeProject/user-office-core/wiki/How-to-create-new-questionnaire-component-(BACKEND))<br />
+Learn more on how to implement the backend side of the questionnaire component
+- [Validation library](https://github.com/UserOfficeProject/user-office-lib/tree/master/packages/validation)<br />
+It is recommended to implement a validation schema for your new component in the `validation` library. 
+- [Questionnaire ERD](https://github.com/UserOfficeProject/user-office-core/wiki/Questionnaire-ERD)<br />
+Learn more about the underlying data structure of the Questionnaire
