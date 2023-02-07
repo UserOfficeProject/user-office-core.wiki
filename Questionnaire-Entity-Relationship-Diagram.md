@@ -2,7 +2,7 @@
 ![Questionnaire ER diagram](https://user-images.githubusercontent.com/58165815/217251318-b6ef9f48-61e6-4fc4-9030-d330fde565f0.svg)
 
 > Edit diagram
-> https://lucid.app/join
+> https://lucid.app/join <br />
 > Join ID: `69A EKK`
 
 ## Description of tables
