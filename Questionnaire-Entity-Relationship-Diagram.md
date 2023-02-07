@@ -6,6 +6,7 @@
 > Join ID: `69A EKK`
 
 ## Description of tables
+
 * **template_categories** <br />
 Template categories are used to categorize templates and questions. This is so that only relevant questions for the template are used in the template. For example, questions for the `Visits` template are not relevant in the `Proposals` template.
 
@@ -19,3 +20,14 @@ For the front to use active_templates functionality you can use HOC `withMarkTem
 * **topics**<br />
 Topics are a way to group questions within the template together in multiple steps. They have a clear visual representation in the questionnaire and are visualized as steps.
 
+* **question_dependencies**<br />
+The template is a dynamic questionnaire form. It can be made so that the visibility of some questions depends on answers made for other questions before. This table describes these dependencies.
+
+* **templates**<br />
+A set of questions
+
+* **questionaries**<br />
+A set of answers
+
+* **proposals, samples, visits, etc...**<br />
+In the context of questionnaires, these tables are external entities that reference the questionnaire as a related set of questions/answers questionnaire by its `questionary_id`
