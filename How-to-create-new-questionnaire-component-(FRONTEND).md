@@ -33,7 +33,8 @@ Here are the field names and descriptions the definition has
  questionForm | () => FormComponent<Question> | A form used in the administration panel to define a question (more on this below)  
  questionTemplateRelationForm | () => FormComponent<QuestionTemplateRelation> | A form used in the administration panel to define a question template relation (more on that below) 
  renderers |   {questionRenderer: (props: { question: Question;}) => JSX.Element \| null; answerRenderer: (props: { answer: Answer }) => JSX.Element \| null;} \| null | Rendering of the question and answer that is displayed in the review, you can import and use the `defaultRenderer` for this field for the default behavior. If you want to exclude your question from review completely you can set renderers to `undefined`   
- createYupValidationSchema | ((field: Answer) => object) \| null | Yup validation rules for the answer
+ createYupValidationSchema | CreateYupValidation \| null | [Yup](https://github.com/jquense/yup) validation rules for the answer
+ getYupInitialValue | GetYupInitialValue;  | Initial value for [Yup](https://github.com/jquense/yup) validation framework
  readonly | boolean;  | if true then no answer will be produced. This could be set to true for special or decorative components
  creatable | boolean;  | if true then the question can be added to a questionary. Could be set to false for special-purpose components
  icon | JSX.Element | The icon for the component 
