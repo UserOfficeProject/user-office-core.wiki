@@ -141,4 +141,6 @@ Now when the backend part is done, go ahead and implement the frontend part
 - [PDF generation](https://github.com/UserOfficeProject/user-office-factory)<br />
 In order to support PDF generation with your new datatype you will also need to make adjustments to user-office-factory
 - [Validation library](https://github.com/UserOfficeProject/user-office-lib/tree/master/packages/validation)<br />
-It is recommended to implement a validation schema for your new component in `validation` library. 
+It is recommended to implement a validation schema for your new component in the `validation` library. 
+- [Questionnaire ERD](https://github.com/UserOfficeProject/user-office-core/wiki/Questionnaire-ERD)<br />
+Learn more about underlying data structure of the Questionnaire
