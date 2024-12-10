@@ -1,9 +1,7 @@
 # Questionnaire Entity Relationship Diagram
 ![Questionnaire ER diagram](https://user-images.githubusercontent.com/58165815/217251318-b6ef9f48-61e6-4fc4-9030-d330fde565f0.svg)
 
-> Edit diagram
-> https://lucid.app/join <br />
-> Join ID: `69A EKK`
+[View in lucid.app](https://lucid.app/lucidchart/72a39d0c-f7af-478f-8918-57cf180857db/edit?invitationId=inv_14ae976e-2209-44bb-9079-26263a8e4ae9)
 
 ## Description of tables
 
