@@ -1,7 +1,7 @@
 ## Introduction
 The new Invite System replaces the old placeholder-based redeem code mechanism. This redesign aligns with our long-term goal of removing placeholder user data and removing user management responsibility from  the UserOffice project.
 
-The goal is to allow configuring a user's permissions **before** they are registered in our system.
+The purpose of invite code system feature is to allow configuring a user's permissions **before** they are registered in our system.
 
 ## What is an Invite Code?
 An invite code is a unique 12 character alphanumeric identifier generated to invite a user and associate specific claims with them.
