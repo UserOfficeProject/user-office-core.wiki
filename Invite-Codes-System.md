@@ -15,7 +15,7 @@ Key Points:
 ### ER model
 <img src="https://github.com/user-attachments/assets/09528a78-1d24-4e40-b5f5-dc6a20c90068" alt="ER Model" width="700"/>
 
-### Future considerations
+## Future considerations
 The Invite System is designed with a basic yet **extensible structure** (see ER diagram above). 
 Potential future use cases include:
 
