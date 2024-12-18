@@ -12,7 +12,7 @@ Key Points:
 - Invite codes are stored in the invite_codes table.
 - Claims are stored in related tables (role_invites, coproposer_invites and other tables that can be added to extend the invite functionality).
 
-### ER model
+## ER model
 <img src="https://github.com/user-attachments/assets/09528a78-1d24-4e40-b5f5-dc6a20c90068" alt="ER Model" width="700"/>
 
 ## Future considerations
